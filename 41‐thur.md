@@ -37,3 +37,40 @@ Begin by clearly defining the probability space in which you work.
 2. [10 pts]
 
 Zachary and Nikhila are contestants on a game show called “Spin to
+Homework 7                         MCIT 5920                         3
+
+Win.” They each stand in front of their own large, identical spinning
+wheel. Each wheel is divided into equal sections numbered 1, 2, 3, . . . , 3n,
+where n is a positive integer.
+
+Zachary spins his wheel and lands on a number c. Independently, Nikhila
+spins her wheel and lands on a number d. Assume both wheels are fair.
+
+The game features two different bonus prizes:
+
+• The Sum Bonus (S): awarded if c + d is divisible by 3.
+
+• The Product Bonus (P): awarded if c · d is divisible by 3.
+
+Are the events of winning the Sum Bonus and the Product Bonus inde-
+pendent? Begin by clearly defining the probability space in which you
+work, and then prove your answer.
+
+3. [10 pts]
+
+On her week-long trip to sunny Puerto Rico, Sara brought 7 hats, one
+for each day of the week. Each hat has a different color: blue, red, green,
+white, black, orange, and purple.
+
+Sara chooses a permutation of the 7 hats uniformly at random to decide
+the order in which she will wear them throughout the week (first hat on
+Sunday, second on Monday, . . . , seventh on Saturday).
+
+What is the probability that the first hat in the permutation is the blue
+one, given that the last hat in the permutation is the orange one?
+
+For this problem we use the probability space of a random permuta-
+tion. You do not have to define it since it was defined in lecture.
+
+
+
